@@ -1,0 +1,1 @@
+Learning-log is a repo or folder which logs our progress
