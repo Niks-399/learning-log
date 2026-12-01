@@ -10,4 +10,8 @@ print(big_farms)
 print(len(big_farms))
 
 
- 
+for i in range(len(land_acres)):
+    print(refs[i], land_acres[i])
+
+for ref, size in zip(refs, land_acres, strict=True):
+    print(ref, size)
