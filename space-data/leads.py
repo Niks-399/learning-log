@@ -15,3 +15,12 @@ for i in range(len(land_acres)):
 
 for ref, size in zip(refs, land_acres, strict=True):
     print(ref, size)
+    
+total = 0
+count = 0
+for land in land_acres:
+    if land > 0:
+        total = total + land 
+        count = count + 1
+
+print(total / count)
