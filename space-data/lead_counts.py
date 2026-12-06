@@ -43,3 +43,10 @@ print(counts3)
 
 print(counts == counts2)
 print(counts == counts3)
+
+
+
+lead = {"ref" : "SV-0003", "name" : "niks", "lane" : "hot", "language" : "English", "source" : "tally"}
+
+print(lead["name"])
+print(lead.get("email", "not given"))
