@@ -50,3 +50,35 @@ lead = {"ref" : "SV-0003", "name" : "niks", "lane" : "hot", "language" : "Englis
 
 print(lead["name"])
 print(lead.get("email", "not given"))
+
+
+refs = ["SV-0001", "EX-0001", "TR-0001", "SV-0002", "CS-0001", "SV-0003", "SV-0003", "EX-0002"]
+
+print(len(refs))
+
+print(len(set(refs)))
+
+sources = set()
+
+for lead in leads:
+    sources.add(lead[3])
+
+print(sources)
+
+whatsapp_languages = set()
+website_languages = set()
+
+for lead in leads:
+    if lead[3] == "WhatsApp":
+        whatsapp_languages.add(lead[2])
+    
+for lead in leads:
+    if lead[3] == "website":
+        website_languages.add(lead[2])
+
+print(whatsapp_languages)
+print(website_languages)
+
+print(whatsapp_languages & website_languages)
+print(website_languages - whatsapp_languages)
+print(whatsapp_languages - website_languages)
